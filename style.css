@@ -76,6 +76,9 @@ main{position:relative;z-index:3}
 .notizia .titolo{font-weight:600;line-height:1.3;overflow-wrap:anywhere}
 .notizia.prima{flex-direction:column;align-items:stretch;padding:0;overflow:hidden}
 .notizia.prima .foto{width:100%;aspect-ratio:16/9;border-radius:0}
+.notizia.prima .foto{position:relative;background:#14322a}
+.notizia.prima .foto img{position:relative;object-fit:contain}
+.notizia.prima .foto img.sfondo{position:absolute;inset:0;object-fit:cover;filter:blur(22px) brightness(.75);transform:scale(1.2)}
 .notizia.prima .testo{padding:4px 18px 18px}
 .notizia.prima .titolo{font-size:clamp(1.25rem,2.6vw,1.6rem);font-weight:700;letter-spacing:-.015em;line-height:1.2}
 @media (min-width:700px){.notizie{grid-template-columns:1fr 1fr}.notizia.prima{grid-column:1/-1}}
